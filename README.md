@@ -6,7 +6,7 @@
 
 ---
 
-# 1️⃣ Corrección de Horarios Inconsistentes
+# 1 Corrección de Horarios Inconsistentes
 
 ## Objetivo
 
@@ -28,7 +28,7 @@ Actualiza los registros incorrectos reemplazando el horario de la transacción p
 
 ---
 
-# 2️⃣ Desactivación de Usuarios por Inactividad
+# 2 Desactivación de Usuarios por Inactividad
 
 ## Objetivo
 
@@ -44,7 +44,7 @@ Actualiza el campo `estatus` a `0` para los usuarios que cumplen la condición.
 
 ---
 
-# 3️⃣ Restricción de Nota Mínima
+# 3 Restricción de Nota Mínima
 
 ## Objetivo
 
@@ -59,7 +59,7 @@ Esto garantiza integridad de datos a nivel estructural.
 
 ---
 
-# 4️⃣ Estudiantes que Aprobaron en 2025 y 2026
+# 4 Estudiantes que Aprobaron en 2025 y 2026
 
 ## Objetivo
 
@@ -81,7 +81,7 @@ Obtener estudiantes que:
 
 ---
 
-# 5️⃣ Calificaciones Mayores a 50 en Septiembre 2025
+# 5 Calificaciones Mayores a 50 en Septiembre 2025
 
 ## Objetivo
 
@@ -95,7 +95,7 @@ Listar materias y calificaciones mayores a 50 registradas durante septiembre 202
 
 ---
 
-# 6️⃣ Validación de Seguridad de Contraseñas
+# 6 Validación de Seguridad de Contraseñas
 
 ## Objetivo
 
@@ -118,7 +118,7 @@ Establece la contraseña como cadena vacía para los registros inseguros.
 
 ---
 
-# 7️⃣ Eliminación de Clave Foránea y Columna
+# 7 Eliminación de Clave Foránea y Columna
 
 ## Objetivo
 
@@ -132,7 +132,7 @@ Eliminar la relación de clave foránea y posteriormente remover la columna `id_
 
 ---
 
-# 8️⃣ Segundo Lugar en Exámenes Finalizados (2025)
+# 8 Segundo Lugar en Exámenes Finalizados (2025)
 
 ## Objetivo
 
@@ -148,7 +148,7 @@ Obtener el segundo estudiante con mayor cantidad de exámenes finalizados durant
 
 ---
 
-# 9️⃣ Promedio de Calificación por Materia
+# 9 Promedio de Calificación por Materia
 
 ## Objetivo
 
@@ -162,7 +162,7 @@ Calcular el promedio de calificaciones por materia.
 
 ---
 
-# 🔟 Estudiantes sin Exámenes Registrados
+# 10 Estudiantes sin Exámenes Registrados
 
 ## Objetivo
 
@@ -177,7 +177,7 @@ Esto permite detectar estudiantes inactivos académicamente.
 
 ---
 
-# 1️⃣1️⃣ Reporte Estadístico por Materia
+# 11 Reporte Estadístico por Materia
 
 ## Objetivo
 
